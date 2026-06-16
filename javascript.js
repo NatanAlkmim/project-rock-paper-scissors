@@ -59,19 +59,8 @@ function playGame() {
   btnPedra.disabled = true;
   btnPapel.disabled = true;
   btnTesoura.disabled = true;
-  
 }
-
 
 btnPedra.addEventListener("click", () => playRound("pedra", getComputerChoice()));
 btnPapel.addEventListener("click", () => playRound("papel", getComputerChoice()));
 btnTesoura.addEventListener("click", () => playRound("tesoura", getComputerChoice()));
-
-/*
-for (let i = 0; i < 5; i++) {
-  playRound(getHumanChoice(), getComputerChoice());
-  const fraseAlerta = `Rodpedraada ${i + 1}:\nSua Pontuação: ${humanScore}.\nPontuação da máquina: ${computerScore}.\nEmpates: ${empate}`
-  alert(fraseAlerta);
-  console.log(fraseAlerta);
-}
-*/
